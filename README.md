@@ -2,7 +2,7 @@
 
 I'm [Julian](https://github.com/juliancagadas), a Developer based in Philippines.
 
-I’m a developer who enjoys turning ideas into working projects — from responsive web interfaces and applications to automation and game development.
+I’m a developer who enjoys turning ideas into working projects, from responsive web interfaces and applications to automation and game development.
 
 My main focus is web development using HTML, CSS, JavaScript, React, and TypeScript. I also work with Java, PostgreSQL, MySQL, Git, and GitHub across different projects.
 
@@ -24,7 +24,6 @@ This profile is where I share the projects, experiments, and ideas I build along
 
 ### A Bit About Me :
 
-- 🎣 Fishing is one of my favorite ways to unwind
 - 💻 I enjoy building projects and learning by doing
 - 🧩 I like figuring out how things work, especially when something breaks
 - 🎮 I’m interested in game development and interactive projects
